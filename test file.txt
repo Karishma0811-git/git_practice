@@ -1,3 +1,5 @@
 Hello !
 edited !
 edited !
+
+Hey, We fixed the critical bug.
