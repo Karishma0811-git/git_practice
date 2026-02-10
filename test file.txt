@@ -3,3 +3,4 @@ edited !
 edited !
 
 Hey, We fixed the critical bug.
+Added a very important change.
